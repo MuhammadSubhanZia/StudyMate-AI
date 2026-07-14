@@ -1,0 +1,23 @@
+name = "studymate-worker"
+main = "src/index.ts"
+compatibility_date = "2026-07-13"
+
+workers_dev = true
+preview_urls = true
+
+[observability.logs]
+enabled = true
+
+[[d1_databases]]
+binding = "studymate_db"
+database_name = "studymate-db"
+database_id = "948e45ab-d28d-4b61-aa43-bcc2a2a13586"
+
+[[durable_objects.bindings]]
+name = "SESSION_MEMORY"
+class_name = "SessionMemory"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["SessionMemory"]
+

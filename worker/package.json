@@ -1,0 +1,22 @@
+{
+  "name": "studymate-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@google/genai": "^2.11.0",
+    "agents": "^0.17.3",
+    "expr-eval": "^2.0.2",
+    "mammoth": "^1.12.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260713.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.110.0"
+  }
+}
